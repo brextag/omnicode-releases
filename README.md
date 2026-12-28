@@ -1,2 +1,5 @@
-# omnicode-releases
-Prebuilt desktop binaries for OmniCode (https://www.omnipipe.net)
+# OmniCode Releases
+
+Prebuilt desktop binaries for OmniCode.
+
+Website: https://www.omnipipe.net
